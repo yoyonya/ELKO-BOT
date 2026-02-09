@@ -1,0 +1,80 @@
+Níže je **konsolidovaný interpretační synth přehled**. Popisuje, **jak jsou data vykládána**, nikoli co z nich plyne. Odlišné výklady jsou zachovány jako paralelní pohledy.
+
+---
+
+## 1. Strukturální zlom trhu (2018–2024)
+
+* Období 2018–2024 je interpretováno jako **strukturální zlom** trhu.
+* Úspěch FuseBoxu je v některých výkladech chápán jako důsledek **regulatorního oportunismu** a **lokální adaptace**.
+* Zavedení kovových rozvodnic a povinnost SPD jsou interpretovány jako **destabilizace zavedených výhod** a vznik **tržního vakua**.
+
+---
+
+## 2. Regulatorní a normativní faktory
+
+* Změny norem BS 7671 jsou interpretovány jako **primární spouštěč změn nabídky i poptávky**.
+* AFDD jsou vykládána jako **zdroj systémové nekompatibility**.
+* Nedostupnost zero-crossing a ICL je interpretována jako **strukturální problém distribuce**, nikoli technologií.
+
+---
+
+## 3. Chování elektrikářů a ekonomika rizika
+
+* Neplacené výjezdy jsou interpretovány jako **strukturální ekonomický problém** profese.
+* Elektrikáři jsou chápáni jako **nedobrovolní systémoví integrátoři**.
+* Instalatér je interpretován jako aktér motivovaný **minimalizací call-backů**, nikoli cenou komponenty.
+* Trh je vykládán jako řízený **obavou z odpovědnosti a neplacené práce**.
+* Alibi Theory interpretuje nákupní chování jako **obranný mechanismus proti odpovědnosti**.
+* Rozdíl UK vs. CZ je interpretován jako rozdíl v **architektuře viny a přenosu rizika**.
+
+---
+
+## 4. Sociální validace a přenos důvěry
+
+* Sdílení pozitivních zkušeností na fórech a YouTube je interpretováno jako **sociální validace**.
+* Technická podpora je interpretována jako **neformální / stínové pojištění** proti reputačním a finančním ztrátám.
+* Značky jsou chápány jako **štít proti problémům**, nikoli pouze dodavatelé komponent.
+* Přenos důvěry z příslušenství na rozvodnice je interpretován jako **omezený fyzickou kvalitou produktu**.
+
+---
+
+## 5. Produktové vlastnosti jako spouštěče chování
+
+* Ergonomie a prostor rozvodnic FuseBox jsou interpretovány jako **spouštěč změny chování**.
+* Haptické a zvukové vlastnosti jsou vykládány jako **proxy indikátory vnitřní/skryté kvality**.
+* FuseBox je interpretován jako značka optimalizující **vnímanou hodnotu**, nikoli maximální technickou specifikaci.
+* Středové cenové pozicování („ne nejlevnější, ne prémiový“) je chápáno jako **záměrná strategie**.
+
+---
+
+## 6. Technický problém LED inrush a architektury řešení
+
+* Vysoké náběhové proudy LED jsou interpretovány jako **klíčový technický problém** trhu časových relé.
+* Inrush odolnost je chápána jako **hlavní diferenciační faktor**.
+* Timer + Contactor architektura je interpretována jako **emergentní standard** vzniklý selháním integrovaných časovačů.
+* Stykač je vykládán jako **neefektivní a nežádoucí workaround**.
+* Hardwarové filtry jsou interpretovány jako **proveditelnější řešení** než systémové certifikace.
+
+---
+
+## 7. Vstupní strategie a portfoliové výklady
+
+* Strategie „Single-Product Spearhead / Entry“ je interpretována jako **validní** a v některých výkladech jako **jediná životaschopná**.
+* Široká portfoliová strategie je vykládána jako **neefektivní**.
+* Jednoproduktová strategie je interpretována jako způsob **obejití rebate struktur** a **budování důvěry**.
+* Niche specializace (např. Zano, Danlers) je interpretována jako **životaschopná strategie**.
+* Cross-sell je interpretován jako funkční **do limitu fyzické kvality produktu**.
+
+---
+
+## 8. Distribuce, bariéry a narativy vstupu
+
+* Rebate systém a privátní značky velkoobchodů jsou interpretovány jako **hlavní strukturální bariéry**, nikoli technická kvalita produktu.
+* Decentralizovaný model Edmundsonu je vykládán jako **příležitost pro bottom-up vstup**; Edmundson Electrical je interpretován jako **nejvhodnější vstupní bod**.
+* Existence v LuckinsLive je interpretována jako **nutná, nikoli postačující podmínka** vstupu.
+* Nedostatečná skladová hloubka v UK je chápána jako **kritické selhání vstupní strategie**.
+* „Made in EU / Czech Republic“ a lokální montáž/označení jsou interpretovány jako **pozitivní signály důvěry** a **obcházení stigmatizace levné výroby**.
+* „Amperage Gap“ (16A vs. 8A) je interpretován jako **hlavní narativ průniku**; CRM-91H je vykládán jako **řešitel problému** a v některých výkladech jako **„Trojský kůň“** vstupu.
+* Cenová hladina CRM-91H je interpretována jako **„Best Value“**.
+* PJW Meters je interpretován jako **potenciální úzké hrdlo distribuce**.
+* SMR-T je chápán jako **niche řešení s rizikem poškození značky při nesprávném použití**.

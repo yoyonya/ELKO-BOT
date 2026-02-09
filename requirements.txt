@@ -1,0 +1,11 @@
+python-telegram-bot==22.6
+google-genai
+
+faiss-cpu
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.0+cpu
+sentence-transformers==2.7.0
+
+numpy
+python-dotenv

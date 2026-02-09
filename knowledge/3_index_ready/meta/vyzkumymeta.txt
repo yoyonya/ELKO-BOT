@@ -1,0 +1,69 @@
+1) Oddělení dat, interpretace a závěrů
+
+Nelze oddělit primární data od autorovy syntézy.
+
+Nelze určit, které výroky jsou empirická pozorování.
+
+Nelze rozlišit hypotézy od závěrů.
+
+Nelze vymezit hranice jednotlivých studií v kompozitu textu.
+
+2) Metodika a výběr zdrojů
+
+Není doložena metodika výběru zdrojů ani vzorků diskusí.
+
+Není uvedena reprezentativnost citovaných fór a zkušeností.
+
+Nelze ověřit úplnost souboru „výzkumných fragmentů“.
+
+Neexistuje jednotná metodika sběru dat od distributorů.
+
+3) Kvantitativní a tržní data
+
+Nejsou uvedeny tržní podíly ani objemy prodeje.
+
+Nelze odvodit skutečné tržní výsledky značek.
+
+Nelze kvantifikovat rozšíření popsaných praktik v populaci.
+
+Nelze tvrdit dlouhodobé tržní efekty.
+
+4) Ceny, technické parametry a měření
+
+Uvedené ceny nejsou systematicky ověřeny ani časově ukotveny.
+
+Cenová data nejsou smluvně garantovaná.
+
+Technické parametry nejsou doloženy vlastním měřením.
+
+Nelze potvrdit výrobní lokace komponent.
+
+5) Kauzalita, zobecnitelnost a čas
+
+Nelze tvrdit kauzalitu mimo autorovo tvrzení.
+
+Nelze zobecnit závěry na celý britský trh.
+
+Časové vymezení bodů zlomu nelze ověřit bez externích dat.
+
+Nelze potvrdit dlouhodobou stabilitu strategií.
+
+6) Chování aktérů a poptávka
+
+Nejsou doloženy reálné reakce distributorů.
+
+Nelze tvrdit ochotu zalistování konkrétních produktů.
+
+Neexistují empirické důkazy o chování branch managerů.
+
+Nelze potvrdit reálnou poptávku koncových elektrikářů.
+
+7) Modely, scénáře a validace
+
+Scénáře a skripty jsou hypotetické; chybí výsledky provedení.
+
+Validace strategií není založena na experimentu.
+
+Heuristické modely nejsou empiricky ověřeny.
+
+Nelze z fragmentu vyvodit dlouhodobou udržitelnost strategií.

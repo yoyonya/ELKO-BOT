@@ -1,0 +1,117 @@
+* Britský trh spotřebitelských rozvodnic byl historicky konzervativní s vysokou loajalitou ke značkám
+* Mezi dominantní značky na britském trhu patří Hager, Wylex, MK Sentry a Crabtree
+* Elektrikáři mají tendenci používat značku, na které se vyučili
+* Vstup nového hráče na trh byl obtížný bez masivního marketingu nebo cenového podbízení
+* FuseBox je značka pocházející ze Skotska
+* FuseBox vstoupil na britský trh přibližně v roce 2017
+* Období 2018–2024 je v textech popsáno jako anomálie trhu
+* FuseBox byl akvizován skupinou LED Group (ROBUS) v březnu 2023
+* Dodatek 3 k 17. edici BS 7671 vstoupil v platnost v lednu 2016
+* Předpis 421.1.201 vyžadoval nehořlavé rozvodnice v obytných prostorách
+* Praktickým důsledkem byl přechod z plastových na ocelové rozvodnice
+* Zavedené značky měly výrobní linky optimalizované na plastové rozvodnice
+* První generace kovových rozvodnic zavedených značek byla stísněná a s ostrými hranami
+* FuseBox navrhl kovové šasi bez předchozí plastové produktové historie
+* FuseBox používal 1mm galvanizovanou ocel
+* 18. edice BS 7671 byla vydána v červenci 2018 a účinná od ledna 2019
+* 18. edice BS 7671 zavedla povinnost instalace SPD v mnoha nových instalacích
+* Cena externího SPD kitu byla uváděna v rozmezí 80–150 GBP
+* Instalace SPD vyžadovala vodiče 6 mm² nebo 16 mm²
+* Instalace SPD zabírala místo v rozvodnici a vyžadovala další MCB
+* FuseBox nabídl rozvodnice s továrně integrovaným SPD
+* Cena rozvodnice FuseBox s integrovaným SPD byla uváděna kolem 70–90 GBP
+* Bod zlomu růstu FuseBoxu je časově vymezen na Q4 2019 – Q2 2020
+* V roce 2019 elektrikáři kupovali FuseBox primárně kvůli ceně a splnění normy
+* Diskuze zmiňují motivaci úspory ceny pro koncového klienta
+* Pandemie COVID-19 probíhala v roce 2020
+* V letech 2019–2020 vzrostl vliv YouTube v elektrotechnickém oboru
+* Jsou zmíněny produktové řady FuseBox F2 a F3
+* BG Electrical Fortress měl hlášené problémy s terminálovými šrouby
+* Bylo hlášeno strhávání a deformace šroubů při utahování momentem kolem 2,5 Nm
+* Lewden měl hlášené problémy s tolerancemi šasi a DIN lišt
+* Bylo hlášeno naklánění jističů po instalaci u rozvodnic Lewden
+* Chint nabízel rozvodnice bez přizpůsobení britským instalačním zvyklostem
+* FuseBox používal kulaté knockouts na všech stranách rozvodnice
+* FuseBox umisťoval zemnící a nulové svorky v horní části rozvodnice
+* Rozvodnice FuseBox typu „M“ měly integrované SPD a kabeláž
+* FuseBox zavedl produkt označovaný jako „Mini SPD“
+* Dodatek 2 z roku 2022 zavedl povinnost AFDD
+* FuseBox uvedl jednomodulové AFDD s integrovaným RCBO
+* AFDD jsou digitální zařízení analyzující proudový šum
+* AFDD analyzují frekvenční pásmo přibližně 100 kHz až 100 MHz
+* Invertorové spotřebiče generují elektrický šum pomocí PWM
+* Byla hlášena falešná vypínání AFDD při provozu praček
+* Byly uváděny konkrétní kombinace spotřebičů a AFDD způsobující problémy
+* Existují zmínky o stahování AFDD produktů FuseBox z trhu v roce 2022
+* Průměrný call-out poplatek elektrikáře byl uváděn v rozmezí 80–150 GBP
+* Odhadovaná ztráta na jeden neplacený výjezd byla uváděna 205–355 GBP
+* Indukční varné desky mají únikový proud přibližně 5–10 mA
+* RCD 30 mA mohou vybavit při proudech kolem 15–24 mA
+* RCD typu AC mohou být ovlivněny DC složkami proudu
+* RCD typu A nebo F jsou dražší než typ AC
+* Starší britské domy často nemají nulový vodič ve vypínači
+* Chytré vypínače odebírají parazitní proud přes svítidlo
+* LED svítidla mohou slabě svítit nebo blikat při vypnutém vypínači
+* Bypass moduly se instalují u svítidla
+* Levné rezistorové bypassy generují teplo
+* IP68 konektory instalované v britské půdě selhávaly dle zkušeností elektrikářů
+* Pryskyřičné spojky stojí přibližně 20 GBP za spoj
+* Gelové boxy jsou levnější a rychlejší na instalaci než pryskyřičné spojky
+* Jsou uváděny odkazy na diskusní fóra, YouTube videa a produktové stránky k tématům AFDD, RCD, LED ghostingu a konektorů
+* Trh časových relé na DIN lištu ve Spojeném království je popsán jako vysoce komoditizovaný
+* Na trhu časových relé dominují privátní značky velkoobchodů
+* Standardní časová relé dimenzovaná na 8 A selhávají při LED zátěžích
+* LED drivery generují vysoké náběhové proudy
+* Dochází ke svařování kontaktů relé při spínání LED zátěží
+* Instalatéři reportují selhání časovačů v řádu dnů až týdnů
+* Běžným workaroundem je použití externího stykače
+* Použití stykače zvyšuje cenu, zabírá místo na DIN liště a zvyšuje hlučnost
+* Jsou jmenovány značky Schneider Electric, Finder, Eaton, RS PRO a ELKO EP
+* CRM-91H má kontakty dimenzované na 16 A
+* CRM-91H má univerzální napájení 12–240 V AC/DC
+* CRM-91H má deklarovanou odolnost vůči náběhovým proudům 30 A, u některých verzí až 80 A peak
+* Schneider RE17 má kontakty dimenzované na 8 A
+* RS PRO relé jsou typicky dimenzována na 8 A
+* Orientační cena Schneider RE17 je uváděna 60–70 GBP
+* Orientační cena ELKO EP CRM-91H je uváděna 23–28 GBP
+* Orientační cena RS PRO relé je uváděna 20–40 GBP
+* RS Components prodává produkty ELKO EP
+* Produkty ELKO EP jsou uvedeny v databázi LuckinsLive
+* Privátní značky velkoobchodů zahrnují Newlec, Acel a Proteus
+* Rexel používá centralizovaný distribuční model
+* Edmundson Electrical používá decentralizovaný model s autonomií poboček
+* CEF má silnou vertikální integraci a ochranu privátní značky
+* RS Components funguje jako data-driven e-commerce distributor
+* Jsou popsány neplacené call-backy a jejich ekonomický dopad na instalatéry
+* Instalatéři jsou popsáni jako vysoce averzní k reklamacím
+* LED technologie vytvořily technický problém náběhových proudů, který starší standardy neřešily
+* CRM-91H je označen jako univerzální časové relé s 16A kontaktem
+* Jsou definovány tři scénáře terénního chování označené „The Urgent Pro“, „The Origin Hunter“ a „The Volume Buyer“
+* V databázi Edmundson / LuckinsLive existují produktové karty TER-9-230V a AN-E3
+* Elko Ep UK Ltd je vedeno jako dodavatel v systému LuckinsLive
+* Některé produkty ELKO EP jsou zalistovány u Edmundson Electrical
+* PJW Meters je uváděn jako UK distributor ELKO EP
+* SMR-T je navržen pro instalace bez nulového vodiče
+* SMR-T používá triakový výstup
+* SMR-T není určen pro kapacitní LED zátěže
+* Orientační cena SMR-T je uváděna kolem 13 GBP
+* FuseBox komunikuje tým 20 expertů na design a montáž
+* FuseBox uvádí montáž a kontrolu produktů ve Skotsku
+* FuseBox se nepozicuje jako nejlevnější značka na trhu
+* FuseBox je levnější než Hager
+* FuseBox je dražší než low-end značky
+* Elucian je značka využívající pozici mateřské firmy Scolmore
+* Scolmore má silnou pozici v oblasti vypínačů a zásuvek
+* Elektrikář v UK vystupuje také jako designer instalace
+* Elektrikář v UK podepisuje EIC a nese odpovědnost za návrh i provedení
+* PI pojištění kryje chyby návrhu, opomenutí a nesprávné rady
+* Standardní záruka výrobce kryje materiál, nikoli práci
+* Elektrikáři preferují značky s lokální technickou podporou v UK
+* Důvěra elektrikářů je ovlivněna haptickými a fyzickými vlastnostmi produktů
+* Měkké šrouby jsou vnímány jako negativní vlastnost
+* Tuhost šasi rozvodnice je vnímána jako indikátor robustnosti
+* Vnitřní prostor rozvodnice je vnímán jako důležitý parametr
+* FuseBox je chválen za velký nulový můstek a vnitřní prostor
+* Britský právní rámec zahrnuje Part P, self-certification a CPS systémy
+* V ČR jsou role projektanta, montéra a revizního technika legislativně odděleny
+* Zpráva uvádí, že byla sestavena na základě 51 výzkumných fragmentů
